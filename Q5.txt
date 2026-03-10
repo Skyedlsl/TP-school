@@ -1,0 +1,12 @@
+La boucle for est une boucle qui permet de parcourir un ensemble de valeurs (tableau, liste, classe, ...)
+
+- synthaxe : 
+for [valeur] in [element à parcourir] : 	#explication
+	code à réaliser
+
+
+De plus, on peut le combiner à la fonction in range qui permet d'iterer un nombre de fois voulu
+- exemple : 
+for i in range len(tableau):			#change toutes les cases d'un tableau de taille n en 0
+	tableau[i]=0
+	i+=1

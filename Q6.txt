@@ -1,0 +1,13 @@
+La boucle while permet d'effectuer un morceau de code tant qu'une condition n'est pas atteinte.
+
+- Synthaxe : 
+while [condition] :			#explication
+	code à excecuter
+
+
+!!! attention, il faut vérifier que notre condition va être vérifié à un moment sous peine de créer une boucle infini !!!
+
+- exemple : 
+i = 5
+while i < 10 : 
+	i -= 1
